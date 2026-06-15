@@ -1,0 +1,9 @@
+9bde3758bd1473b5ca743178e731f3fefc944273:quick-module-infra/src/main/java/com/liujl/quick/module/infra/controller/admin/file/FileConfigController.http:generic-api-key:12
+9bde3758bd1473b5ca743178e731f3fefc944273:quick-module-infra/src/main/java/com/liujl/quick/module/infra/controller/admin/file/FileConfigController.http:generic-api-key:13
+9bde3758bd1473b5ca743178e731f3fefc944273:quick-module-infra/src/main/java/com/liujl/quick/module/infra/controller/admin/file/FileConfigController.http:generic-api-key:32
+9bde3758bd1473b5ca743178e731f3fefc944273:quick-module-infra/src/main/java/com/liujl/quick/module/infra/controller/admin/file/FileConfigController.http:generic-api-key:33
+9bde3758bd1473b5ca743178e731f3fefc944273:quick-module-system/src/main/java/com/liujl/quick/module/system/controller/admin/oauth2/OAuth2OpenController.http:generic-api-key:52
+9bde3758bd1473b5ca743178e731f3fefc944273:quick-module-system/src/main/java/com/liujl/quick/module/system/controller/admin/oauth2/OAuth2OpenController.http:generic-api-key:55
+9bde3758bd1473b5ca743178e731f3fefc944273:quick-module-system/src/main/java/com/liujl/quick/module/system/controller/admin/oauth2/OAuth2OpenController.http:generic-api-key:60
+9bde3758bd1473b5ca743178e731f3fefc944273:quick-server/src/main/resources/application.yaml:generic-api-key:280
+9bde3758bd1473b5ca743178e731f3fefc944273:quick-server/src/main/resources/application.yaml:generic-api-key:281
