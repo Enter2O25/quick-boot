@@ -245,6 +245,7 @@ Quick Boot is prepared as a long-term open-source project:
 * `CONTRIBUTING.md` documents contribution workflow
 * `SECURITY.md` documents security reporting and secret handling
 * `CHANGELOG.md` tracks important changes
+* [Starter usage examples](docs/starter-usage-examples.md) show common Web, Redis, MyBatis, and Job integration patterns
 * Public configuration files use environment variable placeholders
 * `application-local.yaml` is ignored and should remain private
 
@@ -257,7 +258,7 @@ Planned improvements:
 * Add API documentation and sample endpoints
 * Add unit and integration tests
 * Improve GitHub Actions checks
-* Add starter usage examples
+* Expand starter usage examples into runnable module-level demos
 * Document permission, tenant, and data permission modules
 * Improve release notes and changelog workflow
 * Provide frontend-backend integration examples
@@ -559,6 +560,7 @@ http://localhost:48080
 * 通过 `CONTRIBUTING.md` 说明贡献流程
 * 通过 `SECURITY.md` 说明安全问题报告方式
 * 通过 `CHANGELOG.md` 记录版本变化
+* 通过 [Starter 使用示例](docs/starter-usage-examples.md) 说明 Web、Redis、MyBatis、Job 的常见接入方式
 * 公开配置只保留环境变量占位符
 * `application-local.yaml` 只用于本地开发，不提交到仓库
 
@@ -571,7 +573,7 @@ http://localhost:48080
 * 增加接口文档和示例接口
 * 增加单元测试和集成测试
 * 优化 GitHub Actions 检查
-* 补充 starter 模块的使用示例
+* 将 starter 使用示例扩展为模块级可运行 demo
 * 补充权限、多租户、数据权限等模块的使用说明
 * 增加版本发布说明和 Changelog
 * 提供前后端联调示例
